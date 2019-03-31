@@ -1,24 +1,6 @@
-Preparazione applicativo
-------------------------
+# Operazioni preliminari
 
-[Scaricare l'ultima versione del programma](download) e compiere le
-[operazioni preliminari](preparazione-evento).
-
-Nozioni di base sull'utilizzo
------------------------------
-
-Leggere le nozioni di base sulle caratteristiche dell'applicativo
-
--   [Struttura delle pagine](struttura-pagine)
--   [Funzionalita base](funzionalita-base)
-
-Principali procedure operative
-------------------------------
-
-
-Prima di partire... Importazione risorse attese
----------------------------
-
+## Importazione risorse attese
 Se è stata prevista una fase di preaccreditamento, è possibile
 precaricare nelle RISORSE ATTESE i dati di volontari, mezzi,
 attrezzature ed operatori accreditati per l'evento.
@@ -33,19 +15,14 @@ colonne evidenziate in giallo.
 -   ![Importazione mezzi
     attesi](/wiki/download/importazione_-_mezzi_attesi.xls)
 
-Prima di partire... Predisposizione moduli di accreditamento
-----------------------------------------
-
+## Predisposizione moduli di accreditamento
 Una volta importati i dati nelle risorse attese, è possibile generare i
 moduli di accreditamento.
-
 Alcuni moduli di accreditamento (es. volontari e mezzi) contengono dei
 codici a barre che consentono di velocizzare le operazioni di
 registrazione.
 
-Prima di partire... Impostazione dati intervento
-----------------------------
-
+## Impostazione dati intervento
 Cliccando sul pulsante Informazioni intervento (PAGINA
 INIZIALE/CONFIGURAZIONE) è possibile impostare le informazioni relative
 all'intervento. Le informazioni inserite consentiranno a tutte le
@@ -68,8 +45,7 @@ Al momento sono supportati 2 loghi:
 I loghi devono essere caricati in formato JPG. Si consiglia di caricare
 immagini di dimensioni non eccessive (al di sotto dei 100 KB).
 
-Prima di partire... Definizione servizi
--------------------
+## Definizione servizi
 
 È consigliabile definire l'elenco di servizi che durante l'intervento
 verranno assegnati alle risorse.
@@ -82,6 +58,7 @@ essere presenti per un funzionamento corretto dell'applicativo.
 -   ![Importazione
     servizi](/wiki/download/importazione_-_volontari_attesi.xls)
 
+# Principali procedure operative
 ### STAMPA MODULI ACCREDITAMENTO
 
 Per la stampa dei moduli di accreditamento per mezzi ed attrezzature, e
