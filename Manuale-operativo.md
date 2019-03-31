@@ -1,5 +1,3 @@
-?====== Manuale operativo ======
-
 Preparazione applicativo
 ------------------------
 
