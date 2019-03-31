@@ -1,6 +1,6 @@
-====== Manuale operativo ======
+# Manuale operativo
 
-===== Preparazione applicativo =====
+## Preparazione applicativo
 [[download|Scaricare l'ultima versione del programma]] e compiere le [[preparazione-evento|operazioni preliminari]].
 
 ===== Nozioni di base sull'utilizzo =====
